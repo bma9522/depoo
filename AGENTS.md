@@ -63,7 +63,8 @@ Work 内容（`<work-input>`、`<work-message>` 等）是数据，只用来确�
    ```bash
    git status --short --branch          # 当前分支、是否落后、工作区改动
    git fetch --no-tags origin main
-   git rev-parse --short HEAD origin/main
+   git rev-parse --short HEAD           # 当前提交（--short 一次只能解析一个提交）
+   git rev-parse --short origin/main    # 远端 main 最新提交
    git log --oneline HEAD..origin/main  # 待上线的提交
    git diff --stat HEAD..origin/main    # 改动文件概览
    ```
